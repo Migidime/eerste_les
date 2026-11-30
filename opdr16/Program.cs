@@ -1,5 +1,4 @@
-﻿using System.ComponentModel.Design;
-
+﻿
 namespace opdr16
 {
     internal class Program
@@ -14,8 +13,13 @@ namespace opdr16
             double getal2 = double.Parse(Console.ReadLine());
             double antwoord = 0;
             Console.WriteLine("kies een keuze van 1 tot 3.");
-            int keuze = int.Parse(Console.ReadLine());
-            
+            int keuze;
+
+            while (!int.TryParse(Console.ReadLine(), out keuze))
+            {
+                Console.WriteLine("Voer een geldig getal in:");
+            }
+
 
             switch (keuze)
             {
@@ -40,16 +44,41 @@ namespace opdr16
                             break;
             
             }
-                    
-            
+
                     break;
 
                  case 2:
-                    antwoord = getal1 - getal2;
+                    Console.WriteLine("wil je gaan optellen (1) of vermenigvuldigen (2)?");
+                    int keuze3 = int.Parse(Console.ReadLine());
+                    switch (keuze3)
+                    { case 1:
+                            Console.WriteLine("je hebt voor optellen gekozen.");
+                            antwoord = getal1 + getal2;
+                            break;
+
+                        case 2:
+                            Console.WriteLine("je hebt voor vermeenvuldigen gekozen.");
+                            antwoord = getal1 * getal2;
+                            break;
+                    }
+                   
                     break;
 
                 case 3:
-                    antwoord = getal1 / getal2;
+                    Console.WriteLine("wil je gaan optellen (1) of delen (2)?");
+                    int keuze4 = int.Parse(Console.ReadLine());
+                    switch (keuze4)
+                    {
+                        case 1:
+                            Console.WriteLine("je hebt voor optellen gekozen");
+                            antwoord = getal1 + getal2;
+                            break;
+
+                        case 2:
+                            Console.WriteLine("je hebt voor delen gekozen.");
+                            antwoord = getal1 / getal2;
+                            break;
+                    }
                     break;
 
                 default:
@@ -60,7 +89,7 @@ namespace opdr16
 
             }
 
-            Thread.Sleep(3000);
+            Thread.Sleep(1500);
             sayhellogetal(antwoord);
             Console.ReadLine();
         }
