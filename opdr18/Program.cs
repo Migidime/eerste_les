@@ -8,8 +8,12 @@ namespace opdr18
         static void Main(string[] args)
         {
 
-            Console.WriteLine($"{klant.Initialiseer}.");
-            foreach ( klant.Initialiseer) ;
+            //Console.WriteLine($"{klant.Initialiseer}.");
+            foreach (klant k in klant.Initialiseer()) {
+                Console.WriteLine(k.PrintKlant());
+            }
+
+            
         
         }
             
