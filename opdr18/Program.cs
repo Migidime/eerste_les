@@ -11,23 +11,33 @@ namespace opdr18
         {
 
             //Console.WriteLine($"{klant.Initialiseer}.");
-           // foreach (klant k in klant.Initialiseer().OrderBy(k => k.naam)) {
+            // foreach (klant k in klant.Initialiseer().OrderBy(k => k.naam)) {
             {
-                
-                
-                // Console.WriteLine(k.PrintKlant());
-           // }
-            foreach (klant k in klant.Initialiseer())
-            {
-                    Where + k.telefoonnummer .StartsWith(0612345);
 
-                    Console.WriteLine(k.PrintKlant());
+
+                // Console.WriteLine(k.PrintKlant());
+                // }
+
+
+
+
+                //foreach (klant k in klant.Initialiseer().Where(k => k.telefoonnummer.ToString().StartsWith("612345")))
+                //{
+                //    Console.WriteLine(k.PrintKlant());
+                //}
+
+
+
+                //int aantal = klant.Initialiseer().Count();
+                //Console.WriteLine(aantal);
+
+                klant eerste = klant.Initialiseer().First();
+                Console.WriteLine(eerste.PrintKlant());
+
             }
 
 
+
         }
-
-        
-
     }
 }

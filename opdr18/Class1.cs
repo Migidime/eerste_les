@@ -8,11 +8,11 @@ namespace opdr18
 {
     public class klant
     { 
-        private int id;
+        public int id;
         public string naam { get; }
         public int telefoonnummer { get; }
-        private static List<klant> klanten;
-        private static object list;
+        public static List<klant> klanten;
+        public static object list;
 
         public klant(int id, string naam, int telefoonnummer)
         {
