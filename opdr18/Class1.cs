@@ -2,14 +2,15 @@
 using System.Collections.Generic;
 using System.Runtime.CompilerServices;
 using System.Text;
+using System.Linq;
 
 namespace opdr18
 {
     public class klant
     { 
         private int id;
-        private string naam;
-        private int telefoonnummer;
+        public string naam { get; }
+        public int telefoonnummer { get; }
         private static List<klant> klanten;
         private static object list;
 
@@ -39,8 +40,11 @@ namespace opdr18
         }
 
         public string PrintKlant()
-        {
+        { 
+                
+
             return $"[{id}] {naam} - {telefoonnummer}";
+
         }
     }
 }
