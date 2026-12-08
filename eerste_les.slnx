@@ -9,6 +9,7 @@
   <Project Path="opdr17/opdr17.csproj" Id="fdb6283d-6ec1-4ad1-bd7f-75dab4a98970" />
   <Project Path="opdr18/opdr18.csproj" Id="8b6a7ae3-f5ad-4117-984c-3938d07ecca6" />
   <Project Path="opdr2/opdr2.csproj" Id="91afc0df-7e68-4f8c-a631-4371690e4c02" />
+  <Project Path="opdr20/opdr20.csproj" Id="59e98b09-7d36-4ab9-9eaa-726dda47d7a6" />
   <Project Path="opdr3/opdr3.csproj" Id="35feb3ad-332c-4d84-bc63-5b1177244b2f" />
   <Project Path="opdr4/opdr4.csproj" Id="f6a9245c-3308-492f-938e-e0ea0d6e8956" />
   <Project Path="opdr5/opdr5.csproj" Id="d5dc1d18-4b92-411f-8d93-ab72acf0cc76" />
