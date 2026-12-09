@@ -14,7 +14,7 @@ namespace opdr20
                 string? invoer = Console.ReadLine();
                 if (invoer == "stop")
                 {
-                    Console.WriteLine("het doet het voor nu");
+                    //Console.WriteLine("het doet het voor nu");
                     break;
                 }
                 else
@@ -32,18 +32,36 @@ namespace opdr20
             }
 
 
-            foreach (double getal in invoerGeschiedenis)
-            {
-                Console.WriteLine(getal);
-            }
+            
             foreach (double getal in invoerGeschiedenis)
             {
                 Console.WriteLine("dit is het gemmidelde getal die jij allemaal hebt ingevoerd");
                 Thread.Sleep(1500);
                 Console.WriteLine(invoerGeschiedenis.Average());
+                break;
             }
 
+            foreach (double getal in invoerGeschiedenis)
+            {
+                Thread.Sleep(1000);
+                Console.WriteLine("je max invoer is.");
+                Console.WriteLine(invoerGeschiedenis.Max());
+                Thread.Sleep(1500);
+                Console.WriteLine("je min invoer is");
+                Console.WriteLine(invoerGeschiedenis.Min());
+                break;
+            }
+            Console.WriteLine("de rij van hoog naar laag");
+            Thread.Sleep(1000);
+            foreach (double getal in invoerGeschiedenis.OrderByDescending(g=> g))
+            {
+                
+                
+                Console.WriteLine(getal);
+                
+            }
 
+            //foreach (double getal in invoerGeschiedenis getal = getal => 5.5);
         }
     }
 }
