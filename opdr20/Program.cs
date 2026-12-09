@@ -35,8 +35,8 @@ namespace opdr20
             
             foreach (double getal in invoerGeschiedenis)
             {
-                Console.WriteLine("dit is het gemmidelde getal die jij allemaal hebt ingevoerd");
-                Thread.Sleep(1500);
+                Console.WriteLine("dit is het gemmidelde getal dat je had ingevoerd");
+                Thread.Sleep(1000);
                 Console.WriteLine(invoerGeschiedenis.Average());
                 break;
             }
@@ -44,10 +44,10 @@ namespace opdr20
             foreach (double getal in invoerGeschiedenis)
             {
                 Thread.Sleep(1000);
-                Console.WriteLine("je max invoer is.");
+                Console.WriteLine("je grootste getal was.");
                 Console.WriteLine(invoerGeschiedenis.Max());
                 Thread.Sleep(1500);
-                Console.WriteLine("je min invoer is");
+                Console.WriteLine("je kleintste getal was");
                 Console.WriteLine(invoerGeschiedenis.Min());
                 break;
             }
@@ -55,8 +55,8 @@ namespace opdr20
             Thread.Sleep(1000);
             foreach (double getal in invoerGeschiedenis.OrderByDescending(g=> g))
             {
-                
-                
+
+                Thread.Sleep(200);
                 Console.WriteLine(getal);
                 
             }

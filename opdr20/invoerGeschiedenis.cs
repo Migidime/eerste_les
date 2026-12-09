@@ -17,8 +17,6 @@ namespace opdr20
 
             
             this.returngetal = returngetal;
-            
-
 
 
         }
