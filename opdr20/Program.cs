@@ -22,7 +22,15 @@ namespace opdr20
                     double cijfer;
                     if (double.TryParse(invoer, out cijfer))
                     {
-                        invoerGeschiedenis.Add(cijfer);
+                        if (cijfer >= 1 && cijfer <= 10)
+                        {
+                            invoerGeschiedenis.Add(cijfer);
+                        }
+                        else
+                        {
+                            Console.WriteLine("alsjeblieft kies een getal tussen 1 en 10.");
+                        }
+                        
                     }
                     else
                     {
@@ -61,7 +69,14 @@ namespace opdr20
                 
             }
 
-            //foreach (double getal in invoerGeschiedenis getal = getal => 5.5);
+            foreach (double getal in invoerGeschiedenis.Where(cijfer => cijfer > 5.5)) ;
+            {
+                Console.WriteLine("zo veel getallen zijn een voldoende");
+                Console.WriteLine(invoerGeschiedenis.Count(cijfer => cijfer >= 5.5));
+                
+                
+
+            }
         }
     }
 }
